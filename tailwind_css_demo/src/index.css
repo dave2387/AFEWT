@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+@theme {
+    --color-dhvi-500 : rgb(255,150,250);
+}
